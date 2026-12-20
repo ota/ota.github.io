@@ -42,7 +42,7 @@ meta_description: "阿南高専プログラミング研究部の全国高専プ�
 <table class="pc-table">
 <thead><tr><th>部門</th><th>作品名</th><th>受賞</th></tr></thead>
 <tbody>
-<tr><td>課題</td><td>ReLINK −災害時ペット保護・マッチングシステム−</td><td><span class="pc-award top">優秀賞</span><span class="pc-award co">さくらインターネット企業賞</span></td></tr>
+<tr><td>課題</td><td>ReLINK −災害時ペット保護・マッチングシステム−</td><td><span class="pc-award top">🥈 優秀賞</span><span class="pc-award co">さくらインターネット企業賞</span></td></tr>
 <tr><td>自由</td><td>Ren-kei −いつでも練習！「連」と「繋」げる踊り広場−</td><td><span class="pc-award">敢闘賞</span></td></tr>
 <tr><td>競技</td><td>（出場）</td><td>—</td></tr>
 </tbody>
@@ -55,9 +55,9 @@ meta_description: "阿南高専プログラミング研究部の全国高専プ�
 <table class="pc-table">
 <thead><tr><th>部門</th><th>作品名</th><th>受賞</th></tr></thead>
 <tbody>
-<tr><td>課題</td><td>パラシェア −傘をシェアする新しいあたりまえ−<span class="sub"><a href="https://www.procon.gr.jp/uploads/media/BbwoV5fgVAA">予選資料</a> · <a href="https://www.procon.gr.jp/uploads/media/Bbwoce3gVAA">パンフレット</a></span></td><td><span class="pc-award sp">特別賞</span></td></tr>
-<tr><td>課題</td><td>ECOビニ −コンビニから食料廃棄の削減へ−<span class="sub"><a href="https://www.procon.gr.jp/uploads/media/BbwoWPpwVAA">予選資料</a> · <a href="https://www.procon.gr.jp/uploads/media/Bbwoc41AVAA">パンフレット</a></span></td><td><span class="pc-award sp">特別賞</span></td></tr>
-<tr><td>自由</td><td>愛 島 show −災害時にも使える安心離島観光アプリ−<span class="sub"><a href="https://www.procon.gr.jp/uploads/media/BbwoZIuAVAA">予選資料</a> · <a href="https://www.procon.gr.jp/uploads/media/BbwoflkAVAA">パンフレット</a></span></td><td><span class="pc-award sp">特別賞</span></td></tr>
+<tr><td>課題</td><td>パラシェア −傘をシェアする新しいあたりまえ−<span class="sub"><a href="https://www.procon.gr.jp/uploads/media/BbwoV5fgVAA">予選資料</a> · <a href="https://www.procon.gr.jp/uploads/media/Bbwoce3gVAA">パンフレット</a></span></td><td><span class="pc-award sp">🥉 特別賞</span></td></tr>
+<tr><td>課題</td><td>ECOビニ −コンビニから食料廃棄の削減へ−<span class="sub"><a href="https://www.procon.gr.jp/uploads/media/BbwoWPpwVAA">予選資料</a> · <a href="https://www.procon.gr.jp/uploads/media/Bbwoc41AVAA">パンフレット</a></span></td><td><span class="pc-award sp">🥉 特別賞</span></td></tr>
+<tr><td>自由</td><td>愛 島 show −災害時にも使える安心離島観光アプリ−<span class="sub"><a href="https://www.procon.gr.jp/uploads/media/BbwoZIuAVAA">予選資料</a> · <a href="https://www.procon.gr.jp/uploads/media/BbwoflkAVAA">パンフレット</a></span></td><td><span class="pc-award sp">🥉 特別賞</span></td></tr>
 <tr><td>競技</td><td>（出場）</td><td>—</td></tr>
 </tbody>
 </table>
@@ -69,7 +69,7 @@ meta_description: "阿南高専プログラミング研究部の全国高専プ�
 <table class="pc-table">
 <thead><tr><th>部門</th><th>作品名</th><th>受賞</th></tr></thead>
 <tbody>
-<tr><td>課題</td><td>POOI −デジタル投票式ゴミ箱−<span class="sub"><a href="https://www.procon.gr.jp/uploads/media/BbZhxfiwVAA">予選資料</a></span></td><td><span class="pc-award sp">特別賞</span></td></tr>
+<tr><td>課題</td><td>POOI −デジタル投票式ゴミ箱−<span class="sub"><a href="https://www.procon.gr.jp/uploads/media/BbZhxfiwVAA">予選資料</a></span></td><td><span class="pc-award sp">🥉 特別賞</span></td></tr>
 <tr><td>課題</td><td>節電だョ!全員集合 −節電の実践と情報提供で意識を高めるシステム−</td><td><span class="pc-award">敢闘賞</span></td></tr>
 <tr><td>競技</td><td>（出場）</td><td>—</td></tr>
 </tbody>
@@ -82,7 +82,7 @@ meta_description: "阿南高専プログラミング研究部の全国高専プ�
 <table class="pc-table">
 <thead><tr><th>部門</th><th>作品名</th><th>受賞</th></tr></thead>
 <tbody>
-<tr><td>課題</td><td>CYBER WARS −セキュリティ初学者の夜明け−<span class="sub"><a href="https://www.procon.gr.jp/uploads/media/BbfeCTgwVAA">予選資料</a> · <a href="https://www.procon.gr.jp/uploads/media/BbfenL2AVAA">パンフレット</a></span></td><td><span class="pc-award sp">特別賞</span></td></tr>
+<tr><td>課題</td><td>CYBER WARS −セキュリティ初学者の夜明け−<span class="sub"><a href="https://www.procon.gr.jp/uploads/media/BbfeCTgwVAA">予選資料</a> · <a href="https://www.procon.gr.jp/uploads/media/BbfenL2AVAA">パンフレット</a></span></td><td><span class="pc-award sp">🥉 特別賞</span></td></tr>
 <tr><td>競技</td><td>（出場）</td><td>—</td></tr>
 </tbody>
 </table>
@@ -132,7 +132,7 @@ meta_description: "阿南高専プログラミング研究部の全国高専プ�
 <thead><tr><th>部門</th><th>作品名</th><th>受賞</th></tr></thead>
 <tbody>
 <tr><td>課題</td><td>TOZAN −もっと楽しく運動！地元の山がゲームの舞台に！−</td><td><span class="pc-award">敢闘賞</span></td></tr>
-<tr><td>自由</td><td>あ！水ダス（AMIZDAS）−水災害を自ら防ぐ水位監視システム−<span class="sub"><a href="https://www.procon.gr.jp/uploads/media/BbdhdgrAVAA">予選資料</a></span></td><td><span class="pc-award top">優秀賞</span><span class="pc-award co">チームラボ企業賞</span><span class="pc-award co">NICT賞</span></td></tr>
+<tr><td>自由</td><td>あ！水ダス（AMIZDAS）−水災害を自ら防ぐ水位監視システム−<span class="sub"><a href="https://www.procon.gr.jp/uploads/media/BbdhdgrAVAA">予選資料</a></span></td><td><span class="pc-award top">🥈 優秀賞</span><span class="pc-award co">チームラボ企業賞</span><span class="pc-award co">NICT賞</span></td></tr>
 <tr><td>競技</td><td>（出場）</td><td>—</td></tr>
 </tbody>
 </table>
@@ -145,8 +145,8 @@ meta_description: "阿南高専プログラミング研究部の全国高専プ�
 <thead><tr><th>部門</th><th>作品名</th><th>受賞</th></tr></thead>
 <tbody>
 <tr><td>課題</td><td>Star Gallery −素敵な星空を見に行こう−</td><td><span class="pc-award co">さくらインターネット企業賞</span></td></tr>
-<tr><td>課題</td><td>やまおくのほそみち −見張り灯籠で安心安全−<span class="sub"><a href="https://www.procon.gr.jp/uploads/media/BbFqY7YwVAA">予選資料</a> · <a href="https://www.procon.gr.jp/uploads/media/BbFqaIgQVAA">パンフレット</a></span></td><td><span class="pc-award top">優秀賞</span><span class="pc-award co">日立製作所企業賞</span></td></tr>
-<tr><td>自由</td><td>サーモマイスター −IoTでハウス換気判断支援−<span class="sub"><a href="https://www.procon.gr.jp/uploads/media/BbFqw_LQVAA">予選資料</a> · <a href="https://www.procon.gr.jp/uploads/media/BbFqx6EwVAA">パンフレット</a></span></td><td><span class="pc-award sp">特別賞</span></td></tr>
+<tr><td>課題</td><td>やまおくのほそみち −見張り灯籠で安心安全−<span class="sub"><a href="https://www.procon.gr.jp/uploads/media/BbFqY7YwVAA">予選資料</a> · <a href="https://www.procon.gr.jp/uploads/media/BbFqaIgQVAA">パンフレット</a></span></td><td><span class="pc-award top">🥈 優秀賞</span><span class="pc-award co">日立製作所企業賞</span></td></tr>
+<tr><td>自由</td><td>サーモマイスター −IoTでハウス換気判断支援−<span class="sub"><a href="https://www.procon.gr.jp/uploads/media/BbFqw_LQVAA">予選資料</a> · <a href="https://www.procon.gr.jp/uploads/media/BbFqx6EwVAA">パンフレット</a></span></td><td><span class="pc-award sp">🥉 特別賞</span></td></tr>
 <tr><td>競技</td><td>大変申し訳ございませんでした。<span class="sub"><a href="https://www.procon.gr.jp/uploads/media/BbFq5-FgVAA">予選資料</a> · <a href="https://www.procon.gr.jp/uploads/media/BbFq6yDAVAA">パンフレット</a></span></td><td><span class="pc-award top">第3位</span></td></tr>
 </tbody>
 </table>
